@@ -68,6 +68,8 @@
   [View Certificate](https://udemy-certificate.s3.amazonaws.com/pdf/UC-a98fa661-be3d-4bb1-a244-af534f54a1b7.pdf)
 - **Generative Al** (June 2026)
   [View Certificate](https://udemy-certificate.s3.amazonaws.com/pdf/UC-4547c50d-ed4f-4b0b-99b9-37c2ccc5df0c.pdf)
+- **Nutanix Private Cloud Solution** (September 2026)
+  [View Certificate](https://udemy-certificate.s3.amazonaws.com/pdf/UC-1f403c5f-37c9-443f-98be-be63b4183e79.pdf)
 
 ---
 
