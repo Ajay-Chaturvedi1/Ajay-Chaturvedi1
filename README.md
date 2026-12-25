@@ -64,6 +64,9 @@
 
 -  **AWS Certified Solutions Architect – Associate** (November 2025)  
   [View Certificate](https://www.coursera.org/account/accomplishments/specialization/XEH85JGXN48R)
+- **AWS Cloud Technical Essentials** [View Certificate](https://www.coursera.org/account/accomplishments/verify/4VT7MWWHNDQU)
+- **Building Data Lakes on AWS** [View Certificate](https://www.coursera.org/account/accomplishments/verify/I98VWDKMTKES)
+
 
 ## Automation and CI/CD pipeline Certifications:-
 - **Ansible Devops Automation Traininig** (June 2026)
