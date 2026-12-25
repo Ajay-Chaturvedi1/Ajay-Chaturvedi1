@@ -60,22 +60,33 @@
 
 ---
 
-##  Certification
+##  Cloud Certification:- 
 
 -  **AWS Certified Solutions Architect – Associate** (November 2025)  
   [View Certificate](https://www.coursera.org/account/accomplishments/specialization/XEH85JGXN48R)
+
+## Automation and CI/CD pipeline Certifications:-
 - **Ansible Devops Automation Traininig** (June 2026)
   [View Certificate](https://udemy-certificate.s3.amazonaws.com/pdf/UC-a98fa661-be3d-4bb1-a244-af534f54a1b7.pdf)
+- **DevOps CI/CD Project: Jenkins, Ansible and Kubernetes**
+  [View Certificate](https://udemy-certificate.s3.amazonaws.com/pdf/UC-fe6717f2-d42f-45e3-9a7b-a4a26f9e7a2a.pdf)
+
+## Artificial Intelligence Certifications:-
 - **Generative Al** (June 2026)
   [View Certificate](https://udemy-certificate.s3.amazonaws.com/pdf/UC-4547c50d-ed4f-4b0b-99b9-37c2ccc5df0c.pdf)
+  
+
+## Nutanix Certifications:-
 - **Nutanix Private Cloud Solution** (September 2026)
   [View Certificate](https://udemy-certificate.s3.amazonaws.com/pdf/UC-1f403c5f-37c9-443f-98be-be63b4183e79.pdf)
 - **Nutanix Automation Masterclass: Calm, Flow & X-Play**
-  [View Certificate](https://tcsglobal.udemy.com/certificate/UC-e339f0b4-349c-4a99-b078-25f72b9b5e1d/) 
+  [View Certificate](https://udemy-certificate.s3.amazonaws.com/pdf/UC-e339f0b4-349c-4a99-b078-25f72b9b5e1d.pdf)
+
+## Linux Certifications:-
 - **Linux System Programming Techniques & Concepts**
-  [View Certificate](https://tcsglobal.udemy.com/certificate/UC-1b735eb3-ad3e-4a9d-b477-8bf4c1f89570/)
+  [View Certificate](https://udemy-certificate.s3.amazonaws.com/pdf/UC-1b735eb3-ad3e-4a9d-b477-8bf4c1f89570.pdf)
 - **Linux for Network Engineers: Practical Linux with GNS3**
-  [View Certificate](https://tcsglobal.udemy.com/certificate/UC-1b735eb3-ad3e-4a9d-b477-8bf4c1f89570/)
+  [View Certificate](https://udemy-certificate.s3.amazonaws.com/pdf/UC-cc92bbd9-0562-4fe5-89c9-f302c8b931b8.pdf)
 - **Red Hat Training and Certification - RHEL 9 (RH124)**
   [View Certificate](https://tcsglobal.udemy.com/certificate/UC-a9414d50-4fb6-49aa-bc60-66a4924b3620/)
 
