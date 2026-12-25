@@ -71,7 +71,7 @@
 - **Nutanix Private Cloud Solution** (September 2026)
   [View Certificate](https://udemy-certificate.s3.amazonaws.com/pdf/UC-1f403c5f-37c9-443f-98be-be63b4183e79.pdf)
 - **Nutanix Automation Masterclass: Calm, Flow & X-Play**
-- [View Certificate](https://tcsglobal.udemy.com/certificate/UC-e339f0b4-349c-4a99-b078-25f72b9b5e1d/) 
+  [View Certificate](https://tcsglobal.udemy.com/certificate/UC-e339f0b4-349c-4a99-b078-25f72b9b5e1d/) 
 - **Linux System Programming Techniques & Concepts**
   [View Certificate](https://tcsglobal.udemy.com/certificate/UC-1b735eb3-ad3e-4a9d-b477-8bf4c1f89570/)
 - **Linux for Network Engineers: Practical Linux with GNS3**
